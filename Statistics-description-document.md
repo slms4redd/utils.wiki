@@ -25,7 +25,6 @@ The classified statistic process takes a raster data layer in input and one or m
 It may have an input ROI.
 
 The stats post-processing allows, only in the case a single statistic is requested, to pivot the values of the classes of one of the classificators.
-E.g.: TODO:
 
 
 2. **Zonal statistics process**
