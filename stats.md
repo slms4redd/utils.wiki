@@ -20,7 +20,7 @@ UN-REDD projects
 forest type
 protected areas
 
-1. ###Classified statistics process
+1. **Classified statistics process**
 The classified statistic process takes a raster data layer in input and one or more raster layers as classificators. They have to have the same pixel dimensions and the same extents.
 It may have an input ROI.
 
@@ -28,5 +28,5 @@ The stats post-processing allows, only in the case a single statistic is request
 E.g.: TODO:
 
 
-2. ###Zonal statistics process
+2. **Zonal statistics process**
 The zonal statistic process takes a zonal polygonal layer in input, one raster or punctual data layer and one raster classificator layer.
