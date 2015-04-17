@@ -26,6 +26,8 @@ The **main XML elements** which compose the document are:
 1. Classifications and Zonal layers definition
 1. Output definition
 
+A Schema to programatically validate the document is not present so in case of syntax errors a runtime exception will be thrown when the statistic computation is started.
+
 ## A step-by-step XML explanation
 
 All the elements must be wrapped into the tags:
@@ -37,7 +39,7 @@ All the elements must be wrapped into the tags:
 </statistics>
 ```
 
-**Element 1** A couple of elements are used to add metadata to the XML document:
+**Element 1** A couple of elements are used to add metadata to the XML document, no wrapping element here
 ```xml
 <!-- internal name, used as key -->
 <name>samplestat01</name>
