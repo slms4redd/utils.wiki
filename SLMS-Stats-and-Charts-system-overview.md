@@ -5,7 +5,7 @@ The ingestion flow will gather information about which Statistics are interested
 
 *StatsDef* resources contain the complete info for computing the statistics. The statistic action may be parametrized in order to use the layerName, year, month information.
 
-For every statistic run, a corresponding StatsDef Resource is created.
+A *StatsDef* resources is a in-memory data structure used by several platform components (basically a java bean) and it is built from an XML document described in its details in the 
 
 ![statistics administration UI screenshoots](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/statistics.png)
 
