@@ -1,4 +1,3 @@
-## Statistics General concepts
 
 ![Statistic draw](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/Unredd-Statistics-draw.png)
 ### Data layers
