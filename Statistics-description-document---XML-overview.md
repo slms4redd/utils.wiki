@@ -21,11 +21,12 @@ The client will use the configuration to
 The Generic structure of the XML is:
 
 The main XML element which compose the document are:
+
 1. Statistic metadata
-2. Statistic operation
-3. data layer definition
-4. Classifications and Zonal layers definition
-5. Output definition
+1. Statistic operation
+1. data layer definition
+1. Classifications and Zonal layers definition
+1. Output definition
 
 ## A step-by-step XML explanation
 
