@@ -2,7 +2,13 @@
 ## Statistics General concepts
 
 ### Data layers
-The data layer contains the values that will be used for computing statistics. For instance, we may have an “area” raster where every pixel holds the value of the area in sqkm of the area covered by the pixel itself. Or we may have a raster where every pixel holds the value of the density of inhabitants for area unit.
+The data layer contains the values that will be used for computing statistics. 
+For instance, we may have an “area” raster where **every pixel**: 
+
+1. holds the value of the area in sqkm of the area covered by the pixel itself
+1. holds the value of the density of inhabitants for area unit.
+
+The point number 1 is the 
 
 ### Statistics 
 A set of different statistics can be computed on data layers:
