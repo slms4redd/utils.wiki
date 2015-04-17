@@ -1,4 +1,4 @@
-## Statistics description as XML document
+## Overview
 The statistics are defined in a single XML document so multiple software components could use it:
 
 **GeoBatch**
@@ -18,6 +18,15 @@ The client will use the configuration to
 1. how to retrieve a given statistic
 1. how to make a WPS request for a dynamic statistic
 
+The Generic structure of the XML is:
+
+The main XML element which compose the document are:
+1. Statistic metadata
+2. Statistic operation
+3. data layer definition
+4. Classifications and Zonal layers definition
+5. Output definition
+
 ## A step-by-step XML explanation
 
 All the elements must be wrapped into the tags:
@@ -29,7 +38,7 @@ All the elements must be wrapped into the tags:
 </statistics>
 ```
 
-A couple of starting elements are used to add metadata to the XML document:
+**Element 1** A couple of elements are used to add metadata to the XML document:
 ```xml
 <!-- internal name, used as key -->
 <name>samplestat01</name>
@@ -46,7 +55,7 @@ A couple of starting elements are used to add metadata to the XML document:
 <topic>Forest change</topic>
 ```
 
-A list of statistic operation will be computed
+**Element 2** A list of statistic operation will be computed
 ```xml
 <!-- the requested statistic (SUM, COUNT, MIN, MAX, SDEV) -->
 <stats>
@@ -55,7 +64,7 @@ A list of statistic operation will be computed
 </stats>
 ```
 
-The name of the layer holding the data that will be used in statistics
+**Element3** The name of the layer holding the data that will be used in statistics
 ```xml
 <dataLayer>
    <!-- used iff dataLayer is a geoserver layer -->
@@ -67,7 +76,7 @@ The name of the layer holding the data that will be used in statistics
 </dataLayer>
 ```
 
-0..n classification layers elements.
+**Element4** 0..n classification layers elements.
 The statistics will be computed on each classification intersection separately;
 If we have 2 classifications, one on admin areas and the other one on forest type,
 we’ll get the stats for every combination of admin area and forest type 
@@ -105,7 +114,7 @@ An example of zonal classification layer
 </classificationLayer>
 ```
 
-A pivoted classification layer
+A pivoted and ranged classification layer, both pivot and pixel values range specifications are optional.
 ```xml
 <classificationLayer pivot=”true”>
    <!-- layer name for classification -->
@@ -135,7 +144,7 @@ A pivoted classification layer
 </classificationLayer>
 ```
 
-The last main element is the Output element, it describe the output format of the statistics process:
+**Element 5** The last main element is the Output element, it describe the output format of the statistics process:
 ```xml
 <output>
    <!-- only CSV supported at the moment -->
