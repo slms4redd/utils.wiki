@@ -63,7 +63,7 @@ All the elements must be wrapped into the tags:
 </stats>
 ```
 
-**Element3** The name of the layer holding the data that will be used in statistics
+**Element 3** The name of the layer holding the data that will be used in statistics
 ```xml
 <dataLayer>
    <!-- used iff dataLayer is a geoserver layer -->
@@ -75,7 +75,7 @@ All the elements must be wrapped into the tags:
 </dataLayer>
 ```
 
-**Element4** 0..n classification layers elements.
+**Element 4** 0..n classification layers elements.
 The statistics will be computed on each classification intersection separately;
 If we have 2 classifications, one on admin areas and the other one on forest type,
 we’ll get the stats for every combination of admin area and forest type 
