@@ -1,6 +1,6 @@
-
 ## Statistics General concepts
 
+![Statistic draw](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/Unredd-Statistics-draw.png)
 ### Data layers
 The data layer contains the values that will be used for computing statistics. 
 For instance, we may have an “area” raster where **every pixel**: 
