@@ -1,5 +1,5 @@
-## Statistics technical definitions
-We may want a single document describing the statistics, that will be used be multiple actors:
+## Statistics description as XML document
+The statistics are defined in a single XML document so multiple software components could use it:
 
 **GeoBatch**
 
@@ -18,6 +18,17 @@ The client will use the configuration to
 1. how to retrieve a given statistic
 1. how to make a WPS request for a dynamic statistic
 
+## A step-by-step XML explanation
+
+All the document is wrapped between the tags
+
+`<statistics>
+   <statistics>
+     ...
+   </statistics>
+</statistics>`
+
+## An example of complete XML document
 ```xml
 <statistics>
    <statistic>
