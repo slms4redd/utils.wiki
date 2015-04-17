@@ -18,9 +18,7 @@ The client will use the configuration to
 1. how to retrieve a given statistic
 1. how to make a WPS request for a dynamic statistic
 
-The Generic structure of the XML is:
-
-The main XML element which compose the document are:
+The **main XML elements** which compose the document are:
 
 1. Statistic metadata
 1. Statistic operation
