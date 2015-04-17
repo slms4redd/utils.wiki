@@ -15,6 +15,8 @@ For instance, we may have an “area” raster where **every pixel**:
 The example number 1 is the most common data layer used in the SLMS platform.
 Since the data are stored in **EPSG:4326** we need to know, for each pixel, its value in square kilometer in order to calculate the forest/non-forest area having as classification layer a forest mask or Land Cover Classification
 
+The SLMS platform provide a [command-line](https://github.com/slms4redd/utils/tree/master/apparealayer) utility to generate a **EPSG:4326** data layer specifying a OGC Bounding box and the Raster resolution.
+
 ### Statistics 
 A set of different statistics can be computed on data layers:
 
