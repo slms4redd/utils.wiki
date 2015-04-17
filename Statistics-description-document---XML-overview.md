@@ -138,25 +138,24 @@ A pivoted classification layer
 The last main element is the Output element, it describe the output format of the statistics process:
 ```xml
 <output>
-         <!-- only CSV supported at the moment -->
-         <format>CSV<format>
-         <separator>,</separator>
-         <!-- translates empty pivot entries in the given string. 
-              Special values: _EMPTY_ = empty string 
-              default is empty string
-         -->
-         <missingValue>_EMPTY_</missingValue>
+   <!-- only CSV supported at the moment -->
+   <format>CSV<format>
+   <separator>,</separator>
+   <!-- translates empty pivot entries in the given string. 
+            Special values: _EMPTY_ = empty string 
+            default is empty string
+   -->
+   <missingValue>_EMPTY_</missingValue>
 
-         <!-- translates NaN values if required
-              Special values: _EMPTY_ = empty string 
-              default is “NaN”
-         -->
-         <NaNValue></NaNValue>
+   <!-- translates NaN values if required
+            Special values: _EMPTY_ = empty string 
+            default is “NaN”
+    -->
+    <NaNValue></NaNValue>
 
-         <!-- is file is specified, output will be written there, otherwise it will be          
-              printed on sysout -->
-         <file>full/path/to/output/file</file>
-      </output>
+   <!-- is file is specified, output will be written there, otherwise it will be printed on sysout -->
+   <file>full/path/to/output/file</file>
+</output>
 ```
 
 ## An example of complete XML document
