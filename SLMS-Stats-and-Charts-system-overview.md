@@ -1,5 +1,3 @@
-![Statistic draw](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/Unredd-Statistics-draw.png)
-
 ## Statistics
 The ingestion flow will gather information about which Statistics are interested in the just updated layer.
 
