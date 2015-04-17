@@ -11,14 +11,14 @@ For instance, we may have an “area” raster where **every pixel**:
 The example number 1 is the most common data layer used in the SLMS platform.
 Since the data are stored in **EPSG:4326** we need to know, for each pixel, its value in square kilometer in order to calculate the forest/non-forest area having as classification layer a forest mask or Land Cover Classification
 
-### Statistics 
+#### Statistics 
 A set of different statistics can be computed on data layers:
 
 1. **sum**: sums the values in the data layer. For instance, in the “area” raster we may want to sum the area of various pixel to find out the extent of certain sub-areas.
 1. **min, max**: computes the minimum or maximum of the values encountered in the pixels of the data raster. We may use this in order to find out the most (or least) populated areas, when using the density layer.
 1. **standard deviation**: computes the stddev of the encountered values.
 
-### Classifiers
+#### Classifiers
 Statistics are more powerful when aggregated by subsets. We use classificators to aggregate them. For instances, we may aggregate statistics by province: it means that we may find, for every province, the maximum density of population. 
 We may also have multiple classificators operating at once: using both provinces and forest type classificator, we may have the sqkm extension of every forest type for every province.
 
