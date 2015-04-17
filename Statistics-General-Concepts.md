@@ -3,7 +3,7 @@
 
 A visual representation of a quite common statistics process used in the SLMS platform.
 > The data layer holds the value in square kilometers of each pixel, a forest mask for the year *x* is used as a classification layer togheter with a zonal layer in order to get provinces-aggregated results.
-> If this statistic is computed *n* years charts will be produced showing the forest change along the years for each provinces.
+> If this statistic is computed for *n* years charts will be produced showing the forest change along the years for each provinces.
 
 ### Data layers
 The data layer contains the values that will be used for computing statistics. 
