@@ -32,27 +32,27 @@ All the elements must be wrapped into the tags:
 A couple of starting elements are used to add metadata to the XML document:
 ```xml
 <!-- internal name, used as key -->
-      <name>samplestat01</name>
+<name>samplestat01</name>
 
-      <!-- descriptive title to be presented to the user -->
-      <title>Sample stat</title>
-      <!-- detailed info about this stat, for presentation -->
-      <description>A sample test statistic</description>
+<!-- descriptive title to be presented to the user -->
+<title>Sample stat</title>
+<!-- detailed info about this stat, for presentation -->
+<description>A sample test statistic</description>
       
-      <!-- 0..n topics
-           a topic is a simple string, and will be only used on client side 
-           to find out whether a stat is related to a given topic -->
-      <topic>admin1</topic>
-      <topic>Forest change</topic>
+<!-- 0..n topics
+     a topic is a simple string, and will be only used on client side 
+     to find out whether a stat is related to a given topic -->
+<topic>admin1</topic>
+<topic>Forest change</topic>
 ```
 
 A list of statistic operation will be computed
 ```xml
-      <!-- the requested statistic (SUM, COUNT, MIN, MAX, SDEV) -->
-      <stats>
-         <stat>SUM</stat>
-         <stat>COUNT</stat>
-      </stats>
+<!-- the requested statistic (SUM, COUNT, MIN, MAX, SDEV) -->
+<stats>
+   <stat>SUM</stat>
+   <stat>COUNT</stat>
+</stats>
 ```
 
 The name of the layer holding the data that will be used in statistics
@@ -67,31 +67,30 @@ The name of the layer holding the data that will be used in statistics
 </dataLayer>
 ```
 
-<!-- 0..n classification layers.
-         The statistics will be computed on each classification intersection separately;
-         If we have 2 classifications, 
-         one on admin areas and the other one 
-         on forest type,
-         we’ll get the stats for every combination of admin area and forest type 
-        E.g.
-        clsA0, clsB0, ...stats
-        clsA0, clsB1, ...stats
-        clsA0, clsBNb,...stats
-        clsA1, clsB0, ...stats
-        clsA1, clsB1, ...stats
-        clsA1, clsBNb,...stats
-        …
-        clsANa, clsBNb,...stats
+0..n classification layers elements.
+The statistics will be computed on each classification intersection separately;
+If we have 2 classifications, one on admin areas and the other one on forest type,
+we’ll get the stats for every combination of admin area and forest type 
+        
+>         E.g.
+>         clsA0, clsB0, ...stats
+>         clsA0, clsB1, ...stats
+>         clsA0, clsBNb,...stats
+>         clsA1, clsB0, ...stats
+>         clsA1, clsB1, ...stats
+>         clsA1, clsBNb,...stats
+>         …
+>         clsANa, clsBNb,...stats
 
-	In case you only need to compute one stat, you may want to pivot one of the 
-       classification; for instance, pivoting on classification B:
-          clsA0, stat[clasA0,clsB0], stat[clasA0,clsB1], stat[clasA0,clsBNb]
-          clsA1, stat[clasA1,clsB0], stat[clasA1,clsB1], stat[clasA1,clsBNb]
-          ...
-          clsANa, stat[clasANa,clsB0], stat[clasANa,clsB1], stat[clasANa,clsBNb]
+In case you only need to compute one stat, you may want to pivot one of the classification; for instance, pivoting on classification B:
+          
+>           clsA0, stat[clasA0,clsB0], stat[clasA0,clsB1], stat[clasA0,clsBNb]
+>           clsA1, stat[clasA1,clsB0], stat[clasA1,clsB1], stat[clasA1,clsBNb]
+>           ...
+>           clsANa, stat[clasANa,clsB0], stat[clasANa,clsB1], stat[clasANa,clsBNb]
 
-	The pivotted values will always be put at the end of the output lines.
-      -->
+The pivotted values will always be put at the end of the output lines.
+
 An example of zonal classification layer
 ```xml
 <classificationLayer zonal=”true”>
@@ -137,7 +136,6 @@ A pivoted classification layer
 ```
 
 The last main element is the Output element, it describe the output format of the statistics process:
-
 ```xml
 <output>
          <!-- only CSV supported at the moment -->
