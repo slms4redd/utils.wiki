@@ -22,7 +22,7 @@ The **main XML elements** which compose the document are:
 
 1. Statistic metadata
 1. Statistic operation
-1. data layer definition
+1. Data layer definition
 1. Classifications and Zonal layers definition
 1. Output definition
 
