@@ -11,7 +11,7 @@ For instance, we may have an “area” raster where **every pixel**:
 The example number 1 is the most common data layer used in the SLMS platform.
 Since the data are stored in **EPSG:4326** we need to know, for each pixel, its value in square kilometer in order to calculate the forest/non-forest area having as classification layer a forest mask or Land Cover Classification
 
-#### Statistics 
+### Statistics 
 A set of different statistics can be computed on data layers:
 
 1. **sum**: sums the values in the data layer. For instance, in the “area” raster we may want to sum the area of various pixel to find out the extent of certain sub-areas.
@@ -22,7 +22,7 @@ A set of different statistics can be computed on data layers:
 Statistics are more powerful when aggregated by subsets. We use classificators to aggregate them. For instances, we may aggregate statistics by province: it means that we may find, for every province, the maximum density of population. 
 We may also have multiple classificators operating at once: using both provinces and forest type classificator, we may have the sqkm extension of every forest type for every province.
 
-**Classified statistics process**
+#### Classified statistics process
 
 The classified statistic process takes a raster data layer in input and one or more raster layers as classificators. They have to have the same pixel dimensions and the same extents.
 It may have an input ROI.
@@ -36,7 +36,7 @@ Here’s a list of potential layers we may use as classificators:
 * Forest Mask
 * Forest classification
 
-**Zonal statistics process**
+#### Zonal statistics process
 
 The zonal statistic process takes a zonal polygonal layer in input, one raster or punctual data layer and one raster classificator layer.
 
