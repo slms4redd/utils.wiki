@@ -1,7 +1,8 @@
 
 ![Statistic draw](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/Unredd-Statistics-draw.png)
 
-> A visual representation of a quite common statistics process used in the SLMS platform: The data layer holds the value in square kilometers of each pixel, a forest mask for the year *x* is used as a classification layer togheter with a zonal layer in order to get provinces-aggregated results.
+A visual representation of a quite common statistics process used in the SLMS platform.
+> The data layer holds the value in square kilometers of each pixel, a forest mask for the year *x* is used as a classification layer togheter with a zonal layer in order to get provinces-aggregated results.
 > If this statistic is computed *n* years charts will be produced showing the forest change along the years for each provinces.
 
 ### Data layers
