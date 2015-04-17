@@ -22,11 +22,13 @@ The client will use the configuration to
 
 All the document is wrapped between the tags
 
-`<statistics>
+`
+<statistics>
    <statistics>
      ...
    </statistics>
-</statistics>`
+</statistics>
+`
 
 ## An example of complete XML document
 ```xml
