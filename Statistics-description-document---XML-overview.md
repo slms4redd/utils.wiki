@@ -201,23 +201,23 @@ The last main element is the Output element, it describe the output format of th
          <attribute></attribute>
           
          <pivot>
-		<value>1.0</value>
-		<value>2.0</value>
-		<value>3.0</value>
-		<value>4.0</value>
-          </pivot>
+            <value>1.0</value>
+            <value>2.0</value>
+            <value>3.0</value>
+            <value>4.0</value>
+         </pivot>
 
-          <!-- 0..n ranges A value range forms a single class -->
-          <range>
-          	<range>(;0]</range>   <!-- means x <= 0 -->
-          	<isAnExcludeRange>true</isAnExcludeRange>
-          </range>
-          <range>
-          	<range>(0;10]</range>   <!-- means 0 < x <= 10 -->
-          </range>
-          <range>
-          	<range>(10;)</range>   <!-- means 10 < x -->
-          </range>
+         <!-- 0..n ranges A value range forms a single class -->
+         <range>
+            <range>(;0]</range>   <!-- means x <= 0 -->
+            <isAnExcludeRange>true</isAnExcludeRange>
+         </range>
+         <range>
+            <range>(0;10]</range>   <!-- means 0 < x <= 10 -->
+         </range>
+         <range>
+            <range>(10;)</range>   <!-- means 10 < x -->
+         </range>
       </classificationLayer>
 
       <output>
