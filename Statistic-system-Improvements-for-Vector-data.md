@@ -8,11 +8,10 @@ Damiano Giampaoli
 Vietnam SLMS official release
 
 #### State
+* [x] Draft
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] Accepted
 * [ ] Rejected
-* [ ] Deferred
 
 Motivation
 ----------
