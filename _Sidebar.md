@@ -11,4 +11,4 @@ Module **AppStats**
 
 Proposals
 
-1. [Statistic system Improvements for Vector data](https://github.com/slms4redd/utils/wiki/Statistic-system-Improvements-for-Vector-data%5BWIP%5D)
+1. [Statistic system Improvements for Vector data](https://github.com/slms4redd/utils/wiki/Statistic-system-Improvements-for-Vector-data)
