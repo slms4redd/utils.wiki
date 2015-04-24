@@ -15,6 +15,11 @@ Vietnam SLMS official release
 
 Motivation
 ----------
+The Vietnam statistics requirements introduce the need for implement 2 new features:
+
+* Compute the statistics on an existing PostGIS database where the data are already stored, The layers can be accessed through **WFS protocol** and **JDBC direct connection**
+
+* The implementation of a **Forest Matrix Change** described here
 
 Proposal
 --------
