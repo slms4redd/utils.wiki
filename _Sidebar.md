@@ -8,3 +8,7 @@ Module **AppStats**
 1. [General concepts](https://github.com/slms4redd/utils/wiki/Statistics-General-Concepts)
 1. [The statistic document](https://github.com/slms4redd/utils/wiki/The-Statistics-document)
 1. [Technology stack](https://github.com/slms4redd/utils/wiki/Statistics-technology-stack)
+
+Proposals
+
+1. []()
