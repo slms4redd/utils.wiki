@@ -1,6 +1,3 @@
-Statistic system Improvements for Vector data
-===============================================
-
 Overview
 --------
 
