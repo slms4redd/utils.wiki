@@ -1,3 +1,6 @@
+
+## 27-04-2015 - The work on this proposal has been stopped since it's not clear if SLMS team has to work on it.
+
 Overview
 --------
 
