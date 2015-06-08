@@ -15,7 +15,7 @@ Vietnam SLMS official release
 
 Motivation
 ----------
-The Vietnam statistics requirements need for the implementation of a new major portal features:
+The Vietnam statistics requirements need for the implementation of a new major [SLMS](http://slms4redd.org/) feature:
 
 * The implementation of a process which compute a **Forest Matrix Change** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) )
 
