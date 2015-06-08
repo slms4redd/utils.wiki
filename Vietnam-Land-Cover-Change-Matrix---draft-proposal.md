@@ -42,15 +42,12 @@ Requirements
 ------------
 
 
-Proposal
---------
+The Process
+-----------
 
-The point **1** can be addressed following 2 different approaches: 
+See the [process diagram on google docs](https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit), comments are welcomed.
 
-1. performing a **rasterization** of the available data and then compute statistics on the produced raster
-
-2. working directly on the 
-
+TODO: report the diagram directly in this wiki once the process steps are agreed.
 
 Feedback
 --------
