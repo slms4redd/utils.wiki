@@ -41,7 +41,7 @@ The inputs of the process come from 2 different organizations:
 Requirements
 ------------
 
-Starting from the Input dataset described above the process will have to create a set of Landuse Change matrix since we want a single matrix:
+Starting from the Input dataset described above the process will have to create a set of Landuse Change matrices since we want a single matrix:
 
 * For each of the Vietnam provinces
 * For each of the combination between a 2015 NFI provinces and JICA provinces in the years 1990(?), 1995, 2000, 2005, 2010
@@ -50,7 +50,7 @@ in total the process will compute
 
 > **NUM_VIETNAM_PROV(NFI) * NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS**
 
-different matrixes.
+different matrices.
 
 The Process
 -----------
@@ -59,16 +59,19 @@ See the [process diagram on google docs](https://docs.google.com/drawings/d/1xMM
 
 **TODO: report the diagram directly in this wiki once the process steps are agreed.**
 
+Integration with the 
+-----------------------
+
+
+
 Feedback
 --------
 
-Backwards Compatibility
------------------------
-
-TBD
-
 Voting
 ------
+
 Damiano Giampaoli
+
 Gael Sola
+
 Cosimo Togna
