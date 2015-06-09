@@ -26,22 +26,27 @@ The inputs of the process come from 2 different organizations:
 
 * The [JICA](http://www.jica.go.jp/english/) dataset
   A set of **shapefiles**, one for each year available, representing the Vietnam landuse, country based.
-  At the moment **5** shapefiles are available for the years: 1990, 1995, 2000, 2005, 2010.
+  At the moment **5** shapefiles are available for the years: 1990(?), 1995, 2000, 2005, 2010.
 
-* The [NFIS](https://ca.nfis.org/index_eng.html) dataset
+* The NFI dataset provided by the [Ministry of Agricolture and Rural Development](http://www.mard.gov.vn/en/Pages/default.aspx)
   A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
   At the moment **59** shapefiles/mapinfo are available, one for each province.
 
-1. **QUESTION**: WHICH IS THE ORIGINAL SRS OF THIS DATASET?
+1. **QUESTION**: Which is the original SRS of these datasets?
 
-2. **QUESTION**: WHICH IS THE ATTRIBUTES SCHEMA OF THESE FILES?
+2. **QUESTION**: Which is the attribute schema of these datasets?
 
-3. **QUESTION**: IN CASE OF RASTERIZATION, WHICH SPATIAL RESOLUTION MUST BE USED? ARE THERE INFORMATION ABOUT THE SPATIAL RESOLUTIONS OF THE ORIGINAL RASTER DATASET USED?
+3. **QUESTION**: In case a rasterization of the datasets is needed, Which spatial resolution must be used? Are there information about the spatial resolution of the original raster dataset used?
 
 Requirements
 ------------
 
-The Land 
+Starting from the Input dataset described above the process will have to create a set of Landuse Change matrix since we want a single matrix:
+
+* For each of the Vietnam provinces
+* For each of the combination between a 2015 NFI provinces and JICA provinces in the years 1990(?), 1995, 2000, 2005, 2010
+
+in total the process will compute **NUM_VIETNAM_PROV(NFI) * NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS** different matrixes.
 
 The Process
 -----------
