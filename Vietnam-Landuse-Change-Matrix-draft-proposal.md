@@ -59,13 +59,14 @@ See the [process diagram on google docs](https://docs.google.com/drawings/d/1xMM
 
 **TODO: report the diagram directly in this wiki once the process steps are agreed.**
 
-Integration with the 
------------------------
+Integration with the SLMS portal
+--------------------------------
 
-
+This chapter explains how to integrate this new process in the existing SLMS system batch import system
 
 Feedback
 --------
+
 
 Voting
 ------
