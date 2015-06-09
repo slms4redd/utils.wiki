@@ -25,28 +25,23 @@ Input dataset
 The inputs of the process come from 2 different organizations:
 
 * The [JICA](http://www.jica.go.jp/english/) dataset
-  A set of **shapefiles**, one for each year available, representing the Vietnam landcover, country based.
+  A set of **shapefiles**, one for each year available, representing the Vietnam landuse, country based.
   At the moment **5** shapefiles are available for the years: 1990, 1995, 2000, 2005, 2010.
 
-  **QUESTION: WHICH IS THE ORIGINAL SRS OF THIS DATASET?**
-
-  **QUESTION: WHICH IS THE SCHEMA OF THESE SHAPEFILES?**
-
-  **QUESTION: WHICH IS THE SPATIAL RESOLUTION OF THE DATASET?**
-
 * The [NFIS](https://ca.nfis.org/index_eng.html) dataset
-  A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landcover in 2015, Provinces   based.
+  A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
   At the moment **59** shapefiles/mapinfo are available, one for each province.
 
-  **QUESTION: WHICH IS THE ORIGINAL SRS OF THIS DATASET?**
+1. **QUESTION**: WHICH IS THE ORIGINAL SRS OF THIS DATASET?
 
-  **QUESTION: WHICH IS THE SCHEMA OF THESE FILES?**
+2. **QUESTION**: WHICH IS THE ATTRIBUTES SCHEMA OF THESE FILES?
 
-  **QUESTION: WHICH IS THE SPATIAL RESOLUTION OF THE DATASET?**
+3. **QUESTION**: IN CASE OF RASTERIZATION, WHICH SPATIAL RESOLUTION MUST BE USED? ARE THERE INFORMATION ABOUT THE SPATIAL RESOLUTIONS OF THE ORIGINAL RASTER DATASET USED?
 
 Requirements
 ------------
 
+The Land 
 
 The Process
 -----------
