@@ -32,7 +32,7 @@ The inputs of the process come from 2 different organizations:
   A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
   At the moment **59** shapefiles/mapinfo are available, one for each province.
 
-* All the datasets CRS is VN2000
+* JICA and NFIS datasets **CRS** is **VN2000**
 
 * The original imagery from which this landcovers have been has a spatial resolution of 30 meters. This must be take into account in order to properly perform a rasterization.
 
