@@ -53,19 +53,28 @@ different matrices.
 The Process
 -----------
 
+https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit
+
 The process is subdivided in 2 stages
 
-1. The first stage is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features
+1. The first stage is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
 
 2. The second will compute the statistics using the data previously stored in the PostGIS instance
 
 This approach give more flexibility to the process in case of need for data update / reprocessing:
 
+* Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
+
+* If rasterization is needed the raster artifacts can be easily reused
+
+
 
 Integration with the SLMS portal
 --------------------------------
 
-This chapter explains how to integrate this new process in the existing SLMS system batch import system
+This chapter explains how to integrate this new process in the existing SLMS system batch import system.
+
+**To Be Done**
 
 Feedback
 --------
