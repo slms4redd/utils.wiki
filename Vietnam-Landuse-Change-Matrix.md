@@ -85,13 +85,13 @@ This approach give more flexibility to the process in case of need for data upda
 
 The step 2, as described in the diagram, shows both the Raster and Vector approaches, suggesting 2 different implementation for each of the approach:
 
-* **R1** Compute Raster Statistics using the [SLMS portal statistic engine](https://github.com/slms4redd/utils/tree/master/appstats)
+* **R1** Compute Raster Statistics using the [SLMS portal statistic engine](https://github.com/slms4redd/utils/tree/master/appstats). Fastest solution in terms of developments, most of the code Reuse the existing SLMS platform software.
 
-* **R2**
+* **R2** Compute Raster Statistics using the geotools Correlation Matrix process. Fastest solution in terms of performances but requires more work to be integrated in the SLMS portal
 
-* **V1**
+* **V1** Compute Vector Statistics using geotools process in a same way as as done in this fishery project: Slowest solutions in term of performances, a good codebase available to start the developments, require an integration in the SLMS system similar to R2
 
-* **V2**
+* **V2** Compute Vector Statistics using Low level PostGIS functions: Fastest solutions in term of performances, NO good codebase available to start the developments, production of data-specific software more difficult to reuse than a pure java approach.
 
 Integration with the SLMS portal
 --------------------------------
