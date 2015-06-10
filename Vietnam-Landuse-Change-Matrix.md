@@ -8,8 +8,8 @@ Damiano Giampaoli
 Vietnam SLMS official release
 
 #### State
-* [x] Draft
-* [ ] Under Discussion
+* [ ] Draft
+* [x] Under Discussion
 * [ ] Accepted
 * [ ] Rejected
 
@@ -32,11 +32,9 @@ The inputs of the process come from 2 different organizations:
   A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
   At the moment **59** shapefiles/mapinfo are available, one for each province.
 
-1. **QUESTION**: Which is the original SRS of these datasets?
+* All the datasets CRS is VN2000
 
-2. **QUESTION**: Which is the attribute schema of these datasets?
-
-3. **QUESTION**: In case a rasterization of the datasets is needed, Which spatial resolution must be used? Are there information about the spatial resolution of the original raster dataset used?
+* The original imagery from which this landcovers have been has a spatial resolution of 30 meters. This must be take into account in order to properly perform a rasterization.
 
 Requirements
 ------------
@@ -55,9 +53,14 @@ different matrices.
 The Process
 -----------
 
-See the [process diagram on google docs](https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit), comments are welcomed.
+The process is subdivided in 2 stages
 
-**TODO: report the diagram directly in this wiki once the process steps are agreed.**
+1. The first stage is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features
+
+2. The second will compute the statistics using the data previously stored in the PostGIS instance
+
+This approach give more flexibility to the process in case of need for data update / reprocessing:
+
 
 Integration with the SLMS portal
 --------------------------------
