@@ -96,9 +96,8 @@ The step 2, as described in the diagram, shows both the Raster and Vector approa
 Integration with the SLMS portal
 --------------------------------
 
-This chapter explains how to integrate this new process in the existing SLMS system batch import system.
+Once the statistics computation approach will be decided this chapter will explain how to integrate this new process in the existing SLMS batch import system.
 
-**To Be Done**
 
 Feedback
 --------
