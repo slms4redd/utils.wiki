@@ -73,7 +73,11 @@ The Process
 
 https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit
 
-The process is subdivided in 2 stages
+The process is subdivided in 2 different stages, this give more flexibility to the process in case of need for data update / reprocessing:
+
+* Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
+
+* If rasterization is needed the raster artifacts can be easily reused
 
 ![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
 
@@ -85,13 +89,7 @@ The process is subdivided in 2 stages
 
 * **The second stage** will compute the statistics using the data previously stored in the PostGIS instance
 
-This approach give more flexibility to the process in case of need for data update / reprocessing:
-
-* Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
-
-* If rasterization is needed the raster artifacts can be easily reused
-
-The step 2, as described in the diagram, shows both the Raster and Vector approaches, suggesting 2 different implementation for each of the approach:
+The diagram above shows both the Raster and Vector approaches, suggesting 2 different implementation for each of the approach:
 
 * **R1** Compute Raster Statistics using the [SLMS portal statistic engine](https://github.com/slms4redd/utils/tree/master/appstats). Fastest solution in terms of developments, most of the code Reuse the existing SLMS platform software.
 
