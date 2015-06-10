@@ -83,7 +83,15 @@ This approach give more flexibility to the process in case of need for data upda
 
 * If rasterization is needed the raster artifacts can be easily reused
 
+The step 2, as described in the diagram, shows both the Raster and Vector approaches, suggesting 2 different implementation for each of the approach:
 
+* **R1** Compute Raster Statistics using the [SLMS portal statistic engine](https://github.com/slms4redd/utils/tree/master/appstats)
+
+* **R2**
+
+* **V1**
+
+* **V2**
 
 Integration with the SLMS portal
 --------------------------------
