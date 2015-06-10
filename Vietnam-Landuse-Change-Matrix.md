@@ -50,9 +50,9 @@ Starting from the Input dataset described above the process will have to create 
 
 in total the process will compute 
 
-> **NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
+> NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
 >
-> **NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
+> NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
 >
 > 1 * NUM_JICA_YEARS
 
