@@ -75,9 +75,15 @@ https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/
 
 The process is subdivided in 2 stages
 
-1. The first stage is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
 
-2. The second will compute the statistics using the data previously stored in the PostGIS instance
+* **The first stage** is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+
+***
+
+![Step 2 - Landuse Change Matrix computation](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step2_LUCM.png)
+
+* **The second stage** will compute the statistics using the data previously stored in the PostGIS instance
 
 This approach give more flexibility to the process in case of need for data update / reprocessing:
 
