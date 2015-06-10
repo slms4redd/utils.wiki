@@ -11,7 +11,7 @@ Module **AppStats**
 
 Proposals
 
-1. [Vietnam Landcover Change Matrix draft proposal](https://github.com/slms4redd/utils/wiki/Vietnam-Land-Cover-Change-Matrix)
+1. [Vietnam Landcover Change Matrix draft proposal](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix)
 
 
 (Please, Keep this page in synch with the right footer)
