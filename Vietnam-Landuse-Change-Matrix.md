@@ -1,0 +1,117 @@
+Overview
+--------
+
+#### Proposed By
+Damiano Giampaoli
+
+#### Assigned to Release
+Vietnam SLMS official release
+
+#### State
+* [x] Draft
+* [ ] Under Discussion
+* [ ] Accepted
+* [ ] Rejected
+
+Motivation
+----------
+The Vietnam statistics requirements need for the implementation of a new major [SLMS](http://slms4redd.org/) feature:
+
+* The implementation of a process which compute a **LandUse Change Matrix** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) ) aggregating the data by 3 kind of classificators: **country**, **provinces** and **ecoregion zones**.
+
+In the rest of this document the acronym **LUCM** will be used for a single computation of the **L**and**U**se **C**hange **M**atrix using a classificator and a single year.
+
+Will be used **LUCMs** to indicate a set of **LUCM** calculate on a different combination of classificators and years.
+
+Input dataset
+-------------
+
+The inputs of the process come from 2 different organizations:
+
+* The [JICA](http://www.jica.go.jp/english/) dataset
+  A set of **shapefiles**, one for each year available, representing the Vietnam landuse, country based.
+  At the moment **5** shapefiles are available for the years: 1990(?), 1995, 2000, 2005, 2010.
+
+* The NFI dataset provided by the [Ministry of Agricolture and Rural Development](http://www.mard.gov.vn/en/Pages/default.aspx)
+  A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
+  At the moment **59** shapefiles/mapinfo are available, one for each province.
+
+* JICA and NFIS datasets **CRS** is **VN2000**
+
+* The original imagery from which this landcovers have been has a spatial resolution of 30 meters. This must be take into account in order to properly perform a rasterization.
+
+Requirements
+------------
+
+Starting from the Input dataset described above the process will have to create a LUCM:
+
+* For each of the Vietnam provinces, ecoregions and country levels.
+* For each of the combination between the 2015 NFIS and the JICA data for all of the available years 1990(?), 1995, 2000, 2005, 2010
+
+in total the process will compute 
+
+> NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
+>
+> NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
+>
+> 1 * NUM_JICA_YEARS
+
+different matrices.
+
+Compute LUCM: Raster or Vector?
+------------------------------------
+
+Each single LUCM can be computed using a **raster approach** or a **vector approach**. 
+
+* **raster approach** the statistics are computed using a java raster algebra engine. *Pros*: most of the SLMS statistic engine can be reused; No relevant performance issues; *Cons*: The original input dataset requires a rasterization that could introduce an offset with the other official data results.
+
+
+* **vector approach** the statistics are computed performing topologicals and geometricals computations using the input features of the vector inputs datasets. *Pros*: harmonized computation method with the existing Vietnam forest statistics *Cons*: An integration with the SLMS engine is required at least to provide GUI to control the execution and the configuration of the process; performance issues can be relevant.
+
+The Process
+-----------
+
+https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit
+
+The process is subdivided in 2 stages
+
+1. The first stage is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+
+2. The second will compute the statistics using the data previously stored in the PostGIS instance
+
+This approach give more flexibility to the process in case of need for data update / reprocessing:
+
+* Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
+
+* If rasterization is needed the raster artifacts can be easily reused
+
+The step 2, as described in the diagram, shows both the Raster and Vector approaches, suggesting 2 different implementation for each of the approach:
+
+* **R1** Compute Raster Statistics using the [SLMS portal statistic engine](https://github.com/slms4redd/utils/tree/master/appstats). Fastest solution in terms of developments, most of the code Reuse the existing SLMS platform software.
+
+* **R2** Compute Raster Statistics using the geotools Correlation Matrix process. Fastest solution in terms of performances but requires more work to be integrated in the SLMS portal
+
+* **V1** Compute Vector Statistics using geotools process in a same way as as done in this fishery project: Slowest solutions in term of performances, a good codebase available to start the developments, require an integration in the SLMS system similar to R2
+
+* **V2** Compute Vector Statistics using Low level PostGIS functions: Fastest solutions in term of performances, NO good codebase available to start the developments, production of data-specific software more difficult to reuse than a pure java approach.
+
+Integration with the SLMS portal
+--------------------------------
+
+**Work In Progress**
+
+Once the statistics computation approach will be decided this chapter will explain how to integrate this new process in the existing SLMS batch import system.
+
+
+Feedback
+--------
+
+
+Voting
+------
+
+Damiano Giampaoli
+
+Gael Sola
+
+Cosimo Togna
