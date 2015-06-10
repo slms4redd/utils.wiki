@@ -95,7 +95,7 @@ The diagram above shows both the Raster and Vector approaches, suggesting 2 diff
 
 * **R2** Compute Raster Statistics using the geotools Correlation Matrix process. Fastest solution in terms of performances but requires more work to be integrated in the SLMS portal
 
-* **V1** Compute Vector Statistics using geotools process in a same way as as done in this fishery project: Slowest solutions in term of performances, a good codebase available to start the developments, require an integration in the SLMS system similar to R2
+* **V1** Compute Vector Statistics using [this](https://github.com/geotools/geotools/blob/83e50a7ca63f11227d5840463c105ddf6a44330a/modules/unsupported/process-feature/src/main/java/org/geotools/process/vector/IntersectionFeatureCollection.java) geotools vector process in a same way as done [in this](https://github.com/openfigis/figis-geobatch/blob/master/main/geobatch/ie-actions/intersection/src/main/java/it/geosolutions/geobatch/figis/intersection/IntersectionAction.java) fishery project: Slowest solutions in term of performances, a good codebase available to start the developments, require an integration in the SLMS system similar to R2
 
 * **V2** Compute Vector Statistics using Low level PostGIS functions: Fastest solutions in term of performances, NO good codebase available to start the developments, production of data-specific software more difficult to reuse than a pure java approach.
 
