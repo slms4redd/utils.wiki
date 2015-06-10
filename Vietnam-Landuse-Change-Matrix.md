@@ -17,7 +17,11 @@ Motivation
 ----------
 The Vietnam statistics requirements need for the implementation of a new major [SLMS](http://slms4redd.org/) feature:
 
-* The implementation of a process which compute a **Forest Matrix Change** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) )
+* The implementation of a process which compute a **LandUse Change Matrix** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) ) aggregating the data by 3 kind of classificators: **country**, **provinces** and **ecoregion zones**.
+
+In the rest of this document the acronym **LUCM** will be used for a single computation of the **L**and**U**se **C**hange **M**atrix using a classificator and a single year.
+
+Will be used **LUCMs** to indicate a set of **LUCM** calculate on a different combination of classificators and years.
 
 Input dataset
 -------------
@@ -39,16 +43,28 @@ The inputs of the process come from 2 different organizations:
 Requirements
 ------------
 
-Starting from the Input dataset described above the process will have to create a set of Landuse Change matrices since we want a single matrix:
+Starting from the Input dataset described above the process will have to create a LUCM:
 
-* For each of the Vietnam provinces
-* For each of the combination between a 2015 NFI provinces and JICA provinces in the years 1990(?), 1995, 2000, 2005, 2010
+* For each of the Vietnam provinces, ecoregions and country levels.
+* For each of the combination between the 2015 NFIS and the JICA data for all of the available years 1990(?), 1995, 2000, 2005, 2010
 
 in total the process will compute 
 
-> **NUM_VIETNAM_PROV(NFI) * NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS**
+> **NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
+> **NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
+> 1 * NUM_JICA_YEARS
 
 different matrices.
+
+Compute LUCM: Raster or Vector?
+------------------------------------
+
+Each single LUCM can be computed using a **raster approach** or a **vector approach**. 
+
+* **raster approach** the statistics are computed using a java raster algebra engine. *Pros*: most of the SLMS statistic engine can be reused; No relevant performance issues; *Cons*: The original input dataset requires a rasterization that could introduce an offset with the other official data results.
+
+
+* **vector approach** the statistics are computed performing topologicals and geometricals computations using the input features of the vector inputs datasets. *Pros*: harmonized computation method with the existing Vietnam forest statistics *Cons*: An integration with the SLMS engine is required at least to provide GUI to control the execution and the configuration of the process; performance issues can be relevant.
 
 The Process
 -----------
