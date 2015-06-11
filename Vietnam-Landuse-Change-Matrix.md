@@ -50,11 +50,11 @@ Starting from the Input dataset described above the process will have to create 
 
 in total the process will compute 
 
-> NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
->
-> NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
->
-> 1 * NUM_JICA_YEARS
+``
+NUM_VIETNAM_PROV(NFI) * ( NUM_VIETNAM_PROV(JICA) * NUM_JICA_YEARS ) + 
+NUM_VIETNAM_ECOREGIONS(NFI) * ( NUM_VIETNAM_ECOREGIONS(JICA) * NUM_JICA_YEARS ) + 
+1 * NUM_JICA_YEARS
+``
 
 different matrices.
 
@@ -63,21 +63,21 @@ Compute LUCM: Raster or Vector?
 
 Each single LUCM can be computed using a **raster approach** or a **vector approach**. 
 
-* **raster approach** the statistics are computed using a java raster algebra engine. *Pros*: most of the SLMS statistic engine can be reused; No relevant performance issues; *Cons*: The original input dataset requires a rasterization that could introduce an offset with the other official data results.
+* **Raster approach** the statistics are computed using a java raster algebra engine. *Pros*: most of the SLMS statistic engine can be reused; No relevant performance issues; *Cons*: The original input dataset requires a rasterization that could introduce an offset with the other official data results.
 
 
-* **vector approach** the statistics are computed performing topologicals and geometricals computations using the input features of the vector inputs datasets. *Pros*: harmonized computation method with the existing Vietnam forest statistics *Cons*: An integration with the SLMS engine is required at least to provide GUI to control the execution and the configuration of the process; performance issues can be relevant.
+* **Vector approach** the statistics are computed performing topological and geometrical computations using the input features of the vector inputs datasets. *Pros*: harmonized computation method with the existing Vietnam forest statistics *Cons*: An integration with the SLMS engine is required at least to provide GUI to control the execution and the configuration of the process; performance issues can be relevant.
 
 The Process
 -----------
-
-https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit
 
 The process is subdivided in 2 different stages, this give more flexibility to the process in case of need for data update / reprocessing:
 
 * Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
 
 * If rasterization is needed the raster artifacts can be easily reused
+
+The diagrams below can be shown [here](https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit) for a better visualization.
 
 ![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
 
