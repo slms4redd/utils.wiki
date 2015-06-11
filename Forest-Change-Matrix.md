@@ -9,7 +9,7 @@ This is an example of a Forest change matrix:
 
 * The cells of this matrix contains area values (hectares or square kilometers)
 
-So, for example, given the matrix for the province **Dak Lak** the value of the cell at row 8 and column 14 will represent the dimension of the area of forest type 8 at time X that became non-forest type 14 at the time X+5. In this case this transition represents a **Deforestation**
+So, for example, given the matrix for the province **Dak Lak** the value of the cell at row 8 and column 14 will represent the dimension of the area of forest type 8 at time X that became non-forest type 14 at the time X+5. In this case this transition represents a **Deforestation**.
 
 
 
