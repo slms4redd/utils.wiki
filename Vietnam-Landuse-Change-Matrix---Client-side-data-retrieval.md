@@ -2,9 +2,9 @@
 
 ## How to interact with GeoStore 
 
-# Load data LUCMs in geostore
+### Load data LUCMs in geostore
 
-# Retrieve LUCMs from geostore
+### Retrieve LUCMs from geostore
 
 ## Client workflow
 
