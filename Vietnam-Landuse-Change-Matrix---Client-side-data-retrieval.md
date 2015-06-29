@@ -83,7 +83,7 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 
 ### Retrieve LUCMs from geostore
 
-```curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"```
+`curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"`
 
 The search filter is:
 
