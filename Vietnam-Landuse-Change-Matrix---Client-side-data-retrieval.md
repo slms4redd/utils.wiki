@@ -93,6 +93,7 @@ The search filter is:
 <AND>
    <ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>province</value></ATTRIBUTE>
    <ATTRIBUTE><name>zone_name</name><operator>EQUAL_TO</operator><type>STRING</type><value>Nghe An</value></ATTRIBUTE>
+   <ATTRIBUTE><name>period</name><operator>EQUAL_TO</operator><type>STRING</type><value>2000-20015</value></ATTRIBUTE>
 </AND>
 ```
 
