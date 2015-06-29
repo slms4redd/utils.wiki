@@ -21,6 +21,11 @@ The **GeoStore API reference** and the **usage examples** can be found [here](ht
 
 ### Load data LUCMs in geostore
 
+The LUCMs loading on GeoStore is performed by the SLMS backend, this chapter anyway shows how to manually load a LUCM resource for the following reasons:
+
+* Provide the information needed in order to manage/fix the test database during the development
+* Introduce a formal specification of a LUCM using XML describing its main properties with a concrete example
+
 Here is a curl command to add a resource which represents a LUCM in GeoStore:
 
 ```
