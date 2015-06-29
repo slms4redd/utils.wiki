@@ -1,3 +1,6 @@
+
+# WIP
+
 ## Overview
 
 This document explain how the SLMS frontend has to interact with the backend system in order to retrieve a specific **L**and **U**se **C**hange **M**atrix ( **LUCM** ).
@@ -80,6 +83,17 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 
 ### Retrieve LUCMs from geostore
 
+``curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"``
+
+The search filter is:
+
+``
+<AND>
+	<ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>province</value></ATTRIBUTE>
+	<ATTRIBUTE><name>zone_name</name><operator>EQUAL_TO</operator><type>STRING</type><value>Nghe An</value></ATTRIBUTE>
+</AND>
+``
+
 ## Client workflow
 
 1.  WMS Get features info 
@@ -87,3 +101,10 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 1.  GeoStore: Search for LUCMs related to the selected point
 
 1.  GeoStore: Search for a specified LUCM
+
+## Issues
+1.  Capmpo last update con data String
+2.  Encoding dei caratteri vietnamiti per le ricerche
+3.  Quale VM/geostore usare per test?
+4.  Classificazione armonizzata e conversione da vavere ASAP
+5.  Output json: servizi extjs?
