@@ -1,16 +1,15 @@
-### Overview - Test server
+## Overview - Test server
 
-### How to interact with GeoStore 
+## How to interact with GeoStore 
 
-## Load data LUCMs in geostore
+# Load data LUCMs in geostore
 
-## Retrieve LUCMs from geostore
+# Retrieve LUCMs from geostore
 
-### Client workflow
+## Client workflow
 
-1) WMS Get features info 
+1.  WMS Get features info 
 
-2) GeoStore: Search for LUCMs related to the selected point
+1.  GeoStore: Search for LUCMs related to the selected point
 
-3) GeoStore: Search for a specified LUCM
-
+1.  GeoStore: Search for a specified LUCM
