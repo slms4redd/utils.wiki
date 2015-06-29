@@ -107,7 +107,11 @@ Integration with the SLMS portal
 
 Once the statistics computation approach will be decided this chapter will explain how to integrate this new process in the existing SLMS batch import system.
 
-Output interface - web dissemination of the LUCMs
-*************************************************
+###Output interface - web dissemination of the LUCMs
 
-bla bla
+All the the generated LUCMs will be stored in a geostore instances.
+Geostore is a core component of the SLMS platform, see the details [here](https://github.com/geosolutions-it/geostore/wiki).
+
+GeoStore provides a REST interface in order to save and search Resources, the GeoStore requests and WMS (GeoServer) request which the client side of the portal have to perform are described in [this](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval) document.
+
+
