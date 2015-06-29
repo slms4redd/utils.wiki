@@ -106,3 +106,8 @@ Integration with the SLMS portal
 **Work In Progress**
 
 Once the statistics computation approach will be decided this chapter will explain how to integrate this new process in the existing SLMS batch import system.
+
+Output interface - web dissemination of the LUCMs
+*************************************************
+
+bla bla
