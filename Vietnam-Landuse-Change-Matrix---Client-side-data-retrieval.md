@@ -144,7 +144,7 @@ Finally The user can select the LUCM he wants to see (**3**).
 
     Once the zone_type values are retrieved, the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system corresponding to the individuated zones.
     
-    ``curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"``
+    ```curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"```
     
     as we seen [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) we have to use a XML filter, here is an example of the filter to use:
     ```
