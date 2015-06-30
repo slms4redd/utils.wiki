@@ -104,7 +104,7 @@ The store data represents the raw results of a LUCM
 * The number of rows is the same of the column (so a 16x16 matrix)
 
 
-### Retrieve LUCMs from geostore
+### Retrieve a LUCM from geostore
 
 ```
 curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"
@@ -120,15 +120,28 @@ The search filter contained in ``D:\work\data\Vietnam\searchFilter.xml`` is:
 </AND>
 ```
 
-## Client workflow
+## Client backend calls workflow
+
+After a click on the Map performed by the user (**1**) the portal GUI will show a list of statistics (shown as chart, table...) available for the point clicked (**2**). 
+Each map location within the vietnam border could be related to several LUCMs:
+
+* The country one
+
+* One single LUCM related to the province (more than one results if the click is performed around the border of many provinces)
+
+* 0,1,...,n LUCMs related to the ecoregions
+
+Finally The user can select the LUCM he wants to see (3).
 
 1.  WMS Get features info 
 
-    sssss
+    when the user clicks in the maps the client need to know if the click has been performed into the country borders, which province and which ecoregion zone. This could be accomplished with a WMS getFeature info against the Country/Province/Ecoregion layers using the dedicated [OpenLayer controller](http://dev.openlayers.org/docs/files/OpenLayers/Control/WMSGetFeatureInfo-js.html) retriving from the results the fields which indicates the id of the zones to use as zone_type value.
+    The decision If the 3 layers must be always activated to keep stats selection always available (playing with transparency or hiding them) or not (allowing stats selection only if the layer is selected) is left to the portal main developer.
 
 1.  GeoStore: Search for LUCMs related to the selected point
 
-    ssss
+    Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
+
 
 1.  GeoStore: Search for a specified LUCM
     
