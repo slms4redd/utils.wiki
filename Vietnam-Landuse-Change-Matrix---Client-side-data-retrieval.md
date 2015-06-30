@@ -124,9 +124,15 @@ The search filter contained in ``D:\work\data\Vietnam\searchFilter.xml`` is:
 
 1.  WMS Get features info 
 
+    sssss
+
 1.  GeoStore: Search for LUCMs related to the selected point
 
+    ssss
+
 1.  GeoStore: Search for a specified LUCM
+    
+    ssss
 
 ## Issues
 1.  Capmpo last update con data String
