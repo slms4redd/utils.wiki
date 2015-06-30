@@ -179,8 +179,30 @@ Finally The user can select the LUCM he wants to see (**3**).
 
     ```
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-    <ResourceList>
+<ResourceList>
 	<Resource>
+		<Attributes>
+			<attribute type="STRING">
+				<name>zone_type</name>
+				<value>ecoregion</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>zone_name</name>
+				<value>ecoregion_north</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>period</name>
+				<value>2000-2015</value>
+			</attribute>
+			<attribute type="NUMBER">
+				<name>version</name>
+				<value>1.0</value>
+			</attribute>
+			<attribute type="DATE">
+				<name>last_update</name>
+				<value>2015-06-30T14:44:39.262+0000</value>
+			</attribute>
+		</Attributes>
 		<category>
 			<id>4</id>
 			<name>StatsData</name>
@@ -191,6 +213,28 @@ Finally The user can select the LUCM he wants to see (**3**).
 		<name>resource</name>
 	</Resource>
 	<Resource>
+		<Attributes>
+			<attribute type="STRING">
+				<name>zone_type</name>
+				<value>province</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>zone_name</name>
+				<value>Nghe An</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>period</name>
+				<value>2000-2015</value>
+			</attribute>
+			<attribute type="NUMBER">
+				<name>version</name>
+				<value>1.0</value>
+			</attribute>
+			<attribute type="DATE">
+				<name>last_update</name>
+				<value>2015-06-30T14:44:39.262+0000</value>
+			</attribute>
+		</Attributes>
 		<category>
 			<id>4</id>
 			<name>StatsData</name>
@@ -201,6 +245,28 @@ Finally The user can select the LUCM he wants to see (**3**).
 		<name>resource</name>
 	</Resource>
 	<Resource>
+		<Attributes>
+			<attribute type="STRING">
+				<name>zone_type</name>
+				<value>country</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>zone_name</name>
+				<value>vietnam</value>
+			</attribute>
+			<attribute type="STRING">
+				<name>period</name>
+				<value>2000-2015</value>
+			</attribute>
+			<attribute type="NUMBER">
+				<name>version</name>
+				<value>1.0</value>
+			</attribute>
+			<attribute type="DATE">
+				<name>last_update</name>
+				<value>2015-06-30T14:44:39.262+0000</value>
+			</attribute>
+		</Attributes>
 		<category>
 			<id>4</id>
 			<name>StatsData</name>
@@ -210,7 +276,7 @@ Finally The user can select the LUCM he wants to see (**3**).
 		<id>77</id>
 		<name>resource</name>
 	</Resource>
-    </ResourceList>
+</ResourceList>
     ```
 
 
