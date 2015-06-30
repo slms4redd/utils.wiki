@@ -110,7 +110,7 @@ The store data represents the raw results of a LUCM
 curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"
 ```
 
-The search filter is:
+The search filter contained in ``D:\work\data\Vietnam\searchFilter.xml`` is:
 
 ```
 <AND>
