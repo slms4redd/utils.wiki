@@ -145,7 +145,7 @@ Finally The user can select the LUCM he wants to see (3).
 
 1.  GeoStore: Search for a specified LUCM
     
-    ssss
+    at this point the REST call to perform will be the one explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore)
 
 ## Issues
 1.  Capmpo last update con data String
