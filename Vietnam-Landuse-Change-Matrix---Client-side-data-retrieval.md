@@ -213,68 +213,10 @@ Finally The user can select the LUCM he wants to see (**3**).
 		<name>resource</name>
 	</Resource>
 	<Resource>
-		<Attributes>
-			<attribute type="STRING">
-				<name>zone_type</name>
-				<value>province</value>
-			</attribute>
-			<attribute type="STRING">
-				<name>zone_name</name>
-				<value>Nghe An</value>
-			</attribute>
-			<attribute type="STRING">
-				<name>period</name>
-				<value>2000-2015</value>
-			</attribute>
-			<attribute type="NUMBER">
-				<name>version</name>
-				<value>1.0</value>
-			</attribute>
-			<attribute type="DATE">
-				<name>last_update</name>
-				<value>2015-06-30T14:44:39.262+0000</value>
-			</attribute>
-		</Attributes>
-		<category>
-			<id>4</id>
-			<name>StatsData</name>
-		</category>
-		<creation>2015-06-30T15:06:33.059+00:00</creation>
-		<description>description of this resource</description>
-		<id>63</id>
-		<name>resource</name>
+		[...]
 	</Resource>
 	<Resource>
-		<Attributes>
-			<attribute type="STRING">
-				<name>zone_type</name>
-				<value>country</value>
-			</attribute>
-			<attribute type="STRING">
-				<name>zone_name</name>
-				<value>vietnam</value>
-			</attribute>
-			<attribute type="STRING">
-				<name>period</name>
-				<value>2000-2015</value>
-			</attribute>
-			<attribute type="NUMBER">
-				<name>version</name>
-				<value>1.0</value>
-			</attribute>
-			<attribute type="DATE">
-				<name>last_update</name>
-				<value>2015-06-30T14:44:39.262+0000</value>
-			</attribute>
-		</Attributes>
-		<category>
-			<id>4</id>
-			<name>StatsData</name>
-		</category>
-		<creation>2015-06-30T15:06:44.556+00:00</creation>
-		<description>description of this resource</description>
-		<id>77</id>
-		<name>resource</name>
+		[...]
 	</Resource>
 </ResourceList>
     ```
