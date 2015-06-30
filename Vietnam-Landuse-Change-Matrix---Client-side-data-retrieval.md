@@ -135,7 +135,10 @@ Finally The user can select the LUCM he wants to see (3).
 
 1.  WMS Get features info 
 
-    when the user clicks in the maps the client need to know if the click has been performed into the country borders, which province and which ecoregion zone. This could be accomplished with a WMS getFeature info against the Country/Province/Ecoregion layers using the dedicated [OpenLayer controller](http://dev.openlayers.org/docs/files/OpenLayers/Control/WMSGetFeatureInfo-js.html) retriving from the results the fields which indicates the id of the zones to use as zone_type value.
+    When the user clicks in the maps the client need to know if the click has been performed into the country borders, which province and which ecoregion zone. 
+
+    This could be accomplished with a WMS getFeature info against the Country/Province/Ecoregion layers using the dedicated [OpenLayer controller](http://dev.openlayers.org/docs/files/OpenLayers/Control/WMSGetFeatureInfo-js.html) retriving from the results the fields which indicates the id of the zones to use as zone_type value.
+    
     The decision If the 3 layers must be always activated to keep stats selection always available (playing with transparency or hiding them) or not (allowing stats selection only if the layer is selected) is left to the portal main developer.
 
 1.  GeoStore: Search for LUCMs related to the selected point
