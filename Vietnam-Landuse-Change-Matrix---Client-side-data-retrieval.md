@@ -131,9 +131,9 @@ Each map location within the vietnam border could be related to several LUCMs:
 
 * 0,1,...,n LUCMs related to the ecoregions
 
-Finally The user can select the LUCM he wants to see (3).
+Finally The user can select the LUCM he wants to see (**3**).
 
-1.  WMS Get features info 
+1.  **WMS Get features info **
 
     When the user clicks in the maps the client need to know if the click has been performed into the country borders, which province and which ecoregion zone. 
 
@@ -141,12 +141,12 @@ Finally The user can select the LUCM he wants to see (3).
     
     The decision If the 3 layers must be always activated to keep stats selection always available (playing with transparency or hiding them) or not (allowing stats selection only if the layer is selected) is left to the portal main developer.
 
-1.  GeoStore: Search for LUCMs related to the selected point
+1.  **GeoStore: Search for LUCMs related to the selected point**
 
     Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
 
 
-1.  GeoStore: Search for a specified LUCM
+1.  **GeoStore: Search for a specified LUCM**
     
     at this point the REST call to perform will be the one explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore)
 
