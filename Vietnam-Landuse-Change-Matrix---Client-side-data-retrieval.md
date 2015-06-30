@@ -47,7 +47,7 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 			<type>STRING</type>
 			<value>Nghe An</value>
 		</attribute>
-                <attribute>
+		<attribute>
 			<name>period</name>
 			<type>STRING</type>
 			<value>2000-20015</value>
