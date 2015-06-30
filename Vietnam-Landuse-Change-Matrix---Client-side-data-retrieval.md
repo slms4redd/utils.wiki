@@ -1,6 +1,3 @@
-
-# WIP
-
 ## Overview
 
 This document explain how the SLMS frontend has to interact with the backend system in order to retrieve a specific **L**and **U**se **C**hange **M**atrix ( **LUCM** ).
@@ -133,7 +130,7 @@ Each map location within the vietnam border could be related to several LUCMs:
 
 Finally The user can select the LUCM he wants to see (**3**).
 
-1.  **WMS Get features info **
+1.  **WMS Get features info**
 
     When the user clicks in the maps the client need to know if the click has been performed into the country borders, which province and which ecoregion zone. 
 
