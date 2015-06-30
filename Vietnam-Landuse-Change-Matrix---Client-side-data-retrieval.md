@@ -142,13 +142,31 @@ Finally The user can select the LUCM he wants to see (**3**).
 
     Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
 
+```
+<OR>
+	<AND>
+		<ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>country</value></ATTRIBUTE>
+		<ATTRIBUTE><name>zone_name</name><operator>EQUAL_TO</operator><type>STRING</type><value>vietnam</value></ATTRIBUTE>
+		<ATTRIBUTE><name>period</name><operator>EQUAL_TO</operator><type>STRING</type><value>2005-2015</value></ATTRIBUTE>
+	</AND>
+	<AND>
+		<ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>province</value></ATTRIBUTE>
+		<ATTRIBUTE><name>zone_name</name><operator>EQUAL_TO</operator><type>STRING</type><value>Nghe An</value></ATTRIBUTE>
+		<ATTRIBUTE><name>period</name><operator>EQUAL_TO</operator><type>STRING</type><value>2005-2015</value></ATTRIBUTE>
+	</AND>
+	<AND>
+		<ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>ecoregion</value></ATTRIBUTE>
+		<ATTRIBUTE><name>zone_name</name><operator>EQUAL_TO</operator><type>STRING</type><value>ecoregion_north</value></ATTRIBUTE>
+		<ATTRIBUTE><name>period</name><operator>EQUAL_TO</operator><type>STRING</type><value>2005-2015</value></ATTRIBUTE>
+	</AND>
+</OR>
+```
 
 1.  **GeoStore: Search for a specified LUCM**
     
     at this point the REST call to perform will be the one explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore)
 
 ## Issues
-1.  Capmpo last update con data String
 1.  Encoding dei caratteri vietnamiti per le ricerche
 1.  Quale VM/geostore usare per test?
 1.  Classificazione armonizzata e conversione da vavere ASAP
