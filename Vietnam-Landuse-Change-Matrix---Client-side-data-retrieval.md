@@ -226,7 +226,9 @@ Finally The user can select the LUCM he wants to see (**3**).
     
     Once the LUCMs list will be created the retrieval of the LUCM will be easier than explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) since we will know its id, so it would be enough to perform the following request
 
-    ```curl -XGET -H "Content-type: text/xml" "http://178.33.8.123/diss_geostore/rest/data/49"```
+    ```
+    curl -XGET -H "Content-type: text/xml" "http://178.33.8.123/diss_geostore/rest/data/49"
+    ```
     
     and only the data associated to that resource will be returned, so the CSV representing the LUCM
 
