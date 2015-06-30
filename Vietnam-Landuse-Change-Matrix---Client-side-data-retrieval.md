@@ -142,6 +142,8 @@ Finally The user can select the LUCM he wants to see (**3**).
 
     Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
 
+
+
 ```
 <OR>
 	<AND>
