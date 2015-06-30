@@ -230,7 +230,7 @@ Finally The user can select the LUCM he wants to see (**3**).
     
     and only the data associated to that resource will be returned, so the CSV representing the LUCM
 
-## Issues
+## Open issues
 1.  Encoding dei caratteri vietnamiti per le ricerche
 1.  Classificazione armonizzata e conversione da vavere ASAP
 1.  Output json: servizi extjs?
