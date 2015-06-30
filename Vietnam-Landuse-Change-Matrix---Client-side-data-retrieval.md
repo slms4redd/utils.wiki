@@ -143,11 +143,11 @@ Finally The user can select the LUCM he wants to see (**3**).
 1.  **GeoStore: Search for LUCMs related to the selected point**
 
     Once the zone_type values are retrieved, the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system corresponding to the individuated zones.
-
-```curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"```
-
-as we seen [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) we have to use a XML filter, here is an example of the filter to use:
-```
+    
+    ``curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"``
+    
+    as we seen [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) we have to use a XML filter, here is an example of the filter to use:
+    ```
 <OR>
 	<AND>
 		<ATTRIBUTE><name>zone_type</name><operator>EQUAL_TO</operator><type>STRING</type><value>country</value></ATTRIBUTE>
@@ -165,15 +165,53 @@ as we seen [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Chan
 		<ATTRIBUTE><name>period</name><operator>EQUAL_TO</operator><type>STRING</type><value>2005-2015</value></ATTRIBUTE>
 	</AND>
 </OR>
-```
+    ```
 
-Some comments on the filter:
+    Some comments on the filter:
 
-* If we want to retreive the list for a sigle period the attributer **period** must be removed, this depends on the implementation of the gui (the user select the period after the click?)
+    * If we want to retreive the list for a sigle period the attributer **period** must be removed, this depends on the implementation of the gui (the user select the period after the click?)
 
-* The values of **period** and **zone_name** will be replaced with the ones gathered after the WMS getFeatureInfo call (but if zone_type=**country** the value will be always *vietnam* of course)
+    * The values of **period** and **zone_name** will be replaced with the ones gathered after the WMS getFeatureInfo call (but if zone_type=**country** the value will be always *vietnam* of course)
 
-* the entries related to ecoregion and province could be multiple since the getFeatureInfo could return multiple values (user clicks around the border)
+    * the entries related to ecoregion and province could be multiple since the getFeatureInfo could return multiple values (user clicks around the border)
+
+    the output will be like this:
+
+    ```
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <ResourceList>
+	<Resource>
+		<category>
+			<id>4</id>
+			<name>StatsData</name>
+		</category>
+		<creation>2015-06-30T15:06:21.492+00:00</creation>
+		<description>description of this resource</description>
+		<id>49</id>
+		<name>resource</name>
+	</Resource>
+	<Resource>
+		<category>
+			<id>4</id>
+			<name>StatsData</name>
+		</category>
+		<creation>2015-06-30T15:06:33.059+00:00</creation>
+		<description>description of this resource</description>
+		<id>63</id>
+		<name>resource</name>
+	</Resource>
+	<Resource>
+		<category>
+			<id>4</id>
+			<name>StatsData</name>
+		</category>
+		<creation>2015-06-30T15:06:44.556+00:00</creation>
+		<description>description of this resource</description>
+		<id>77</id>
+		<name>resource</name>
+	</Resource>
+    </ResourceList>
+    ```
 
 
 1.  **GeoStore: Search for a specified LUCM**
