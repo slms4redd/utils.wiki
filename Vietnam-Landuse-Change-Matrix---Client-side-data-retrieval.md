@@ -5,7 +5,7 @@
 
 This document explain how the SLMS frontend has to interact with the backend system in order to retrieve a specific **L**and **U**se **C**hange **M**atrix ( **LUCM** ).
 
-Please note that a single **LUCM** is a StatData Resource of the SLMS platform so although this document is "LUCM oriented" the described guidelines are valid to manage and render client-side any kind of SLMS StatsData. 
+Please note that a single **LUCM** stored on the system is a normal **StatData** Resource of the SLMS platform so although this document is "LUCM oriented" the described guidelines are valid to manage and render client-side any kind of SLMS StatsData.
 
 See the [SLMS Stats and Charts system overview](https://github.com/slms4redd/utils/wiki/SLMS-Stats-and-Charts-system-overview) For more information about the StatsData Resource.
 
@@ -50,6 +50,11 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 			<type>STRING</type>
 			<value>Nghe An</value>
 		</attribute>
+                <attribute>
+			<name>period</name>
+			<type>STRING</type>
+			<value>2000-20015</value>
+		</attribute>
 		<attribute>
 			<name>version</name>
 			<type>NUMBER</type>
@@ -60,17 +65,12 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 			<type>DATE</type>
 			<value>2015-06-29 16:28:27.551</value> <!-- or timestamp? -->
 		</attribute>
-		<attribute>
-			<name>period</name>
-			<type>STRING</type>
-			<value>2000-20015</value>
-		</attribute>
 	</Attributes>
 	<description>description of this resource</description>
 	<metadata>variuos metadata</metadata>
 	<name>resource</name>
 	<category>
-		<name>StatsData</name>
+		<name>StatsData</name> <!-- Yes, A LUCM is just a normal StatsData in the SLMS context-->
 	</category>
 	<store>
 		<data>
@@ -84,6 +84,24 @@ Here below an example of LUCM as a geostore resource, contained in ``C:\work\dat
 </Resource>
 ```
 
+here is the description of attributes:
+
+* **zone_type** the zone type indicate the area which the LUCM cover, it could take the following values: 
+
+*country*, *province*, *ecoregion*
+
+* **zone_name** the name of the zone, so **vietnam** if the zone_type=*country* a vietnam province or ecoregion name (or code? see issues) if the zone_type is *ecoregion* or *province*.
+
+* **period** the LUCM compared years, so *1990-2015*, *1995-2015*, *2000-2015*, *2005-2015*, *2010-2015* 
+
+* **version, last_update** fields used to keep track of the updates performed
+
+The store data represents the raw results of a LUCM
+
+* The format will be a CSV
+* The header could be explicit or implicit (implicit in this example) 
+* The meaning is the classification of the different 16 landuse classes (only 5 in this example for semplicity)
+* The number of rows is the same of the column (so a 16x16 matrix)
 
 
 ### Retrieve LUCMs from geostore
@@ -112,7 +130,7 @@ The search filter is:
 
 ## Issues
 1.  Capmpo last update con data String
-2.  Encoding dei caratteri vietnamiti per le ricerche
-3.  Quale VM/geostore usare per test?
-4.  Classificazione armonizzata e conversione da vavere ASAP
-5.  Output json: servizi extjs?
+1.  Encoding dei caratteri vietnamiti per le ricerche
+1.  Quale VM/geostore usare per test?
+1.  Classificazione armonizzata e conversione da vavere ASAP
+1.  Output json: servizi extjs?
