@@ -12,13 +12,15 @@ In order to support the parallel developments of the LUCM backend and frontend s
 
 The test database has been created only to support the developments and it will be turned off in the future.
 
-## How to interact with GeoStore 
+## How to manually interact with GeoStore 
 
 The **GeoStore API reference** and the **usage examples** can be found [here](https://github.com/geosolutions-it/geostore/wiki/REST-API) and [here](https://github.com/geosolutions-it/geostore/wiki/REST-API-examples) .
 
+This chapter explains through examples how to manually interact with geostore using ``curl``.
+
 ### Load data LUCMs in geostore
 
-The LUCMs loading on GeoStore is performed by the SLMS backend, this chapter anyway shows how to manually load a LUCM resource for the following reasons:
+The LUCMs loading on GeoStore is performed by the SLMS backend, this section anyway shows how to manually load a LUCM resource for the following reasons:
 
 * Provide the information needed in order to manage/fix the test database during the development
 * Introduce a formal specification of a LUCM using XML describing its main properties with a concrete example
@@ -140,10 +142,11 @@ Finally The user can select the LUCM he wants to see (**3**).
 
 1.  **GeoStore: Search for LUCMs related to the selected point**
 
-    Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
+    Once the zone_type values are retrieved, the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system corresponding to the individuated zones.
 
-```curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list"```
+```curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"```
 
+as we seen [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) we have to use a XML filter, here is an example of the filter to use:
 ```
 <OR>
 	<AND>
@@ -164,9 +167,22 @@ Finally The user can select the LUCM he wants to see (**3**).
 </OR>
 ```
 
+Some comments on the filter:
+
+* If we want to retreive the list for a sigle period the attributer **period** must be removed, this depends on the implementation of the gui (the user select the period after the click?)
+
+* The values of **period** and **zone_name** will be replaced with the ones gathered after the WMS getFeatureInfo call (but if zone_type=**country** the value will be always *vietnam* of course)
+
+* the entries related to ecoregion and province could be multiple since the getFeatureInfo could return multiple values (user clicks around the border)
+
+
 1.  **GeoStore: Search for a specified LUCM**
     
-    at this point the REST call to perform will be the one explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore)
+    Once the LUCMs list will be created the retrieval of the LUCM will be easier than explained [before](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval#retrieve-a-lucm-from-geostore) since we will know its id, so it would be enough to perform the following request
+
+    ``curl -XGET -H "Content-type: text/xml" "http://178.33.8.123/diss_geostore/rest/data/49"``
+    
+    and only the data associated to that resource will be returned, so the CSV representing the LUCM
 
 ## Issues
 1.  Encoding dei caratteri vietnamiti per le ricerche
