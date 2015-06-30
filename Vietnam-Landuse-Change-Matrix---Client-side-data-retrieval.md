@@ -104,7 +104,7 @@ The store data represents the raw results of a LUCM
 ### Retrieve a LUCM from geostore
 
 ```
-curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?page=0&entries=10&includeAttributes=true&includeData=true"
+curl -XPOST -H "Content-type: text/xml" -d @D:\work\data\Vietnam\searchFilter.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true&includeData=true"
 ```
 
 The search filter contained in ``D:\work\data\Vietnam\searchFilter.xml`` is:
@@ -142,7 +142,7 @@ Finally The user can select the LUCM he wants to see (**3**).
 
     Once the zone_type values are retrieved the client have to perform a REST call to GeoStore in order to retrieve the list of LUCMs available in the system.
 
-
+```curl -XPOST -H "Content-type: text/xml" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list"```
 
 ```
 <OR>
