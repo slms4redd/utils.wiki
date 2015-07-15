@@ -235,4 +235,3 @@ Finally The user can select the LUCM he wants to see (**3**).
 ## Open issues
 1.  Encoding dei caratteri vietnamiti per le ricerche
 1.  Classificazione armonizzata e conversione da vavere ASAP
-1.  Output json: servizi extjs?
