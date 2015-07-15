@@ -240,7 +240,7 @@ The data sent with the POST requests (f.e. the filters used for the researches) 
 
 The request explained in the point 2 become:
 
-    ``curl -XPOST -H "Content-type: text/xml" -H "Accept: application/json" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"``
+    curl -XPOST -H "Content-type: text/xml" -H "Accept: application/json" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"
 
 Note the further HTTP header ``-H "Accept: application/json"``
 
