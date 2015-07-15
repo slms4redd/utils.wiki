@@ -232,6 +232,19 @@ Finally The user can select the LUCM he wants to see (**3**).
     
     and only the data associated to that resource will be returned, so the CSV representing the LUCM
 
+## JSON Output 
+
+In order to retrieve a **json output** from the previous geostore services is enough to set the HTTP header **Accept** to **application/json**.
+
+The data sent with the POST requests (f.e. the filters used for the researches) **must be provided in xml format anyway**.
+
+The request explained in the point 2 become:
+
+    ``curl -XPOST -H "Content-type: text/xml" -H "Accept: application/json" -d @search2.xml "http://178.33.8.123/diss_geostore/rest/resources/search/list?includeAttributes=true"``
+
+Note the further HTTP header ``-H "Accept: application/json"``
+
+
 ## Open issues
 1.  Encoding dei caratteri vietnamiti per le ricerche
 1.  Classificazione armonizzata e conversione da vavere ASAP
