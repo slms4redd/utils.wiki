@@ -16,7 +16,10 @@ Vietnam SLMS official release
 ### August2015: rejected motivations:
 #####This proposal has been rejected and substituted wit a new one after a deeper understanding of the requirements and the datasets available.
 
-The quoted text in the rest of this document represents the old requirements have been changed. In italic is reported a description of the requirement change.
+> The quoted text in the rest of this document represents the old requirements have been changed.
+>
+> *In italic is reported a description of the requirement change.*
+
 See [LINK-LINK-LINK] as the new proposal.
 
 Motivation
