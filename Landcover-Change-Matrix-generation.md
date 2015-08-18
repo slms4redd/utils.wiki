@@ -72,7 +72,7 @@ The Process
 
 The process is subdivided in 2 different stages, this give more flexibility to the process in case of need for data update / reprocessing:
 
-![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
+![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/NFI_ingestion.png)
 
 * **The first stage** is related to the import of the **NFIS** dataset (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
 
