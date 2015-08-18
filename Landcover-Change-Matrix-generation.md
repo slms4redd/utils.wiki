@@ -38,9 +38,11 @@ At the moment **4** time istances are available: 1995, 2000, 2005, 2010.
 The *NFI* dataset, a mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces based.
 At the moment only the Backan province is available, data for other countries will be produced through next year (2016)
 
-The NFIS provinces shapefiles can be found on the (Vietnam forest data sharing system website)[http://maps.vnforest.gov.vn/] and the new data will be relased using this platform
+The NFIS provinces shapefiles can be found on the [Vietnam forest data sharing system website](http://maps.vnforest.gov.vn/) and the new data will be relased using this platform
 
 ![Forestry Data Sharing System](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/ForestryDataSharingSystem.png)
+
+*Search on http://maps.vnforest.gov.vn/ the province shapefiles using the keyword* **nfis** *or* **NFIS**
 
 Requirements
 ------------
