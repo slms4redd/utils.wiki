@@ -8,16 +8,25 @@ Damiano Giampaoli
 Vietnam SLMS official release
 
 #### State
-* [x] Draft
+* [ ] Draft
 * [ ] Under Discussion
 * [ ] Accepted
-* [ ] Rejected
+* [x] Rejected
+
+### August2015: rejected motivations:
+#####This proposal has been rejected and substituted wit a new one after a deeper understanding of the requirements and the datasets available.
+
+The quoted text in the rest of this document represents the old requirements have been changed. In italic is reported a description of the requirement change.
+See [LINK-LINK-LINK] as the new proposal.
 
 Motivation
 ----------
 The Vietnam statistics requirements need for the implementation of a new major [SLMS](http://slms4redd.org/) feature:
 
-* The implementation of a process which compute a **LandUse Change Matrix** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) ) aggregating the data by 3 kind of classificators: **country**, **provinces** and **ecoregion zones**.
+* The implementation of a process which compute a **LandUse Change Matrix** ( described [here](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) ) aggregating the data by 3 kind of classificators: **country**, **provinces** and 
+
+> **ecoregion zones**.
+*August2015 ecoregion zones are not necessary anymore*
 
 In the rest of this document the acronym **LUCM** will be used for a single computation of the **L**and**U**se **C**hange **M**atrix using a classificator and a single year.
 
@@ -28,17 +37,27 @@ Input dataset
 
 The inputs of the process come from 2 different organizations:
 
-* The [JICA](http://www.jica.go.jp/english/) dataset
-  A set of **shapefiles**, one for each year available, representing the Vietnam landuse, country based.
-  At the moment **5** shapefiles are available for the years: 1990(?), 1995, 2000, 2005, 2010.
+> * The [JICA](http://www.jica.go.jp/english/) dataset
+>   A set of **shapefiles**, one for each year available, representing the Vietnam landuse, country based.
+>   At the moment **5** shapefiles are available for the years: 1990(?), 1995, 2000, 2005, 2010.
+>
+>**No** * , the dataset is called **NFI** and is provided already rasterized. In case of an update of one of them (but it shouldn't never happens) the raster will be replaced manually and all the statistics recomputed using the provided GUI facilities. The years are 1995, 2000, 2005, 2010*
 
-* The NFI dataset provided by the [Ministry of Agricolture and Rural Development](http://www.mard.gov.vn/en/Pages/default.aspx)
-  A mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces   based.
-  At the moment **59** shapefiles/mapinfo are available, one for each province.
+|
+>* The NFI dataset provided by the [Ministry of Agricolture and Rural Development (http://www.mard.gov.vn/en/Pages/default.aspx).
+>
+>
+>* The *NFI* dataset, a mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces based. 
+>*At the moment **59** shapefiles/mapinfo are available, one for each province.
+>
+> **NFIS** not NFI, that is the name of the previous dataset
+>
+>  **No** *Only two (August2015) are available: Backan e HaTinh (but HaTinh data seems still not complete)*
 
 * JICA and NFIS datasets **CRS** is **VN2000**
 
-* The original imagery from which this landcovers have been has a spatial resolution of 30 meters. This must be take into account in order to properly perform a rasterization.
+> * The original imagery from which this landcovers have been has a spatial resolution of 30 meters. This must > be take into account in order to properly perform a rasterization.
+> The rasters provided have a spatial resolution of 100 meters
 
 Requirements
 ------------
@@ -100,6 +119,9 @@ The diagram above shows both the Raster and Vector approaches, suggesting 2 diff
 
 * **V2** Compute Vector Statistics using Low level PostGIS functions: Fastest solutions in term of performances, NO good codebase available to start the developments, production of data-specific software more difficult to reuse than a pure java approach.
 
+**Important**
+`August2015: since NFI dataset is provided as a Raster timeseries the **R2** solution seems to be the best option.`
+
 Integration with the SLMS portal
 --------------------------------
 
@@ -113,5 +135,3 @@ All the the generated LUCMs will be stored in a geostore instances.
 Geostore is a core component of the SLMS platform, see the details [here](https://github.com/geosolutions-it/geostore/wiki).
 
 GeoStore provides a REST interface in order to save and search Resources, the GeoStore requests and WMS (GeoServer) request which the client side of the portal have to perform are described in [this](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval) document.
-
-
