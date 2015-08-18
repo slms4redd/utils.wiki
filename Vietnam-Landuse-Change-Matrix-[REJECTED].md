@@ -20,7 +20,7 @@ Vietnam SLMS official release
 >
 > *In italic is reported a description of the requirement change.*
 
-See [LINK-LINK-LINK] as the new proposal.
+Read [this documents](https://github.com/slms4redd/utils/wiki/Landcover-Change-Matrix-generation) as the new proposal.
 
 Motivation
 ----------
