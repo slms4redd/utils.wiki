@@ -53,15 +53,14 @@ in total the process will compute
 
 [ ``1 * NUM_JICA_YEARS`` ]
 
-
 different matrices.
 
-Compute LUCM: Raster or Vector?
+Compute LUCM: Raster approach
 ------------------------------------
 
-* **Raster approach** the statistics are computed using a java raster algebra engine. *Pros*: most of the SLMS statistic engine can be reused; No relevant performance issues; *Cons*: The original input dataset requires a rasterization that could introduce an offset with the other official data results.
+Since most of the data involved is provided in a raster format (GeoTiff) has been decided to rasterize the NFI dataset and compute the statistics using a image processing approach similar to the one adopted in the existing zonal statistics.
 
-* **R2** Compute Raster Statistics using the geotools Correlation Matrix process. Fastest solution in terms of performances but requires more work to be integrated in the SLMS portal
+The (jai-ext)[https://github.com/geosolutions-it/jai-ext] library offers a ChangeMatrix operator that fits the VietnamSLMS requirements.
 
 Integration with the SLMS portal
 --------------------------------
