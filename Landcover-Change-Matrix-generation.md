@@ -31,11 +31,16 @@ Two datasets from different sources
 * The **NFI** dataset
 A Raster timeseries, representing the Vietnam landuse, country based.
 At the moment **4** time istances are available: 1995, 2000, 2005, 2010.
+
 **NB** It's still not clear if the spatial resolution is 30m or 100m
 
 * The **NFIS** dataset 
 The *NFI* dataset, a mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces based.
 At the moment only the Backan province is available, data for other countries will be produced through next year (2016)
+
+The NFIS provinces shapefiles can be found on the (Vietnam forest data sharing system website)[http://maps.vnforest.gov.vn/] and the new data will be relased using this platform
+
+![Forestry Data Sharing System](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/ForestryDataSharingSystem.png)
 
 * NFI and NFIS datasets **CRS** is **VN2000**
 
@@ -67,11 +72,11 @@ The Process
 
 The process is subdivided in 2 different stages, this give more flexibility to the process in case of need for data update / reprocessing:
 
-(https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit) for a better visualization.
-
 ![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
 
-* **The first stage** is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+* **The first stage** is related to the import of the **NFIS** dataset (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+
+The **NFI** is imported using the SLMS standard Timeseries ingestion flow.
 
 ***
 
