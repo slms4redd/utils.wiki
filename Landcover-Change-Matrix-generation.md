@@ -26,7 +26,7 @@ Will be used **LUCMs** to indicate a set of **LUCM** calculate on a different co
 Input dataset
 -------------
 
-Two datasets from different sources
+We have 2 dataset, coming from different sources, having the same **CRS** = **VN2000**
 
 * The **NFI** dataset
 A Raster timeseries, representing the Vietnam landuse, country based.
@@ -41,8 +41,6 @@ At the moment only the Backan province is available, data for other countries wi
 The NFIS provinces shapefiles can be found on the (Vietnam forest data sharing system website)[http://maps.vnforest.gov.vn/] and the new data will be relased using this platform
 
 ![Forestry Data Sharing System](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/ForestryDataSharingSystem.png)
-
-* NFI and NFIS datasets **CRS** is **VN2000**
 
 Requirements
 ------------
