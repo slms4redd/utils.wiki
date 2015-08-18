@@ -62,6 +62,29 @@ Since most of the data involved is provided in a raster format (GeoTiff) has bee
 
 The (jai-ext)[https://github.com/geosolutions-it/jai-ext] library offers a ChangeMatrix operator that fits the VietnamSLMS requirements.
 
+The Process
+-----------
+
+The process is subdivided in 2 different stages, this give more flexibility to the process in case of need for data update / reprocessing:
+
+* Each single matrix can be computed/recomputed independently by the other keeping track of the number of recomputation and last update date.
+
+* If rasterization is needed the raster artifacts can be easily reused
+
+The diagrams below can be shown [here](https://docs.google.com/drawings/d/1xMMJO_g32XNFsvccrwUK8pLZnKNmIaNZ1EUHIk8UOHk/edit) for a better visualization.
+
+![Step 1- Data Import / Update](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/step1_LUCM.png)
+
+* **The first stage** is related to the import of the input data (shapefile or mapinfo) into a PostGIS database, in this stage some more attributes will be added to the features in order to simplify the following steps.
+
+***
+
+![Step 2 - Landuse Change Matrix computation](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/LUCM computation - August2015.png)
+
+* **The second stage** will compute the statistics using the data previously stored in the PostGIS instance
+
+The diagram above shows both the Raster and Vector approaches,
+
 Integration with the SLMS portal
 --------------------------------
 
