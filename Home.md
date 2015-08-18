@@ -23,8 +23,8 @@ The current (August 2015) statistic system is designed to support only Zonal sta
 Seems wise to go through the second option.
 
 1. [Forest Change Matrix](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix) Definition
-1. [](new proposal)
-1. [Landcover Change Matrix generation- OLD REJECTED](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix-%5BREJECTED%5D)
+1. [Landcover Change Matrix generation](https://github.com/slms4redd/utils/wiki/Landcover-Change-Matrix-generation)
+1. [Landcover Change Matrix generation](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix-%5BREJECTED%5D) **OLD-REJECTED**
 1. [Landuse Change Matrix - Client side data retrieval](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval)
 
 
