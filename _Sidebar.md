@@ -12,6 +12,6 @@ Module **AppStats**
 Vietnam documentation
 
 1. [Forest Change Matrix](https://github.com/slms4redd/utils/wiki/Forest-Change-Matrix)
-1. [Landcover Change Matrix generation](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix)
+1. [Landcover Change Matrix generation](https://github.com/slms4redd/utils/wiki/Landcover-Change-Matrix-generation)
 1. [Landuse Change Matrix - Client side data retrieval](https://github.com/slms4redd/utils/wiki/Vietnam-Landuse-Change-Matrix---Client-side-data-retrieval)
 
