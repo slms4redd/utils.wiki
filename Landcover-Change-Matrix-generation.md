@@ -75,7 +75,7 @@ The process is subdivided in 2 different stages, this give more flexibility to t
 
 ***
 
-![Step 2 - Landuse Change Matrix computation](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/LUCM computation - August2015.png)
+![Step 2 - Landuse Change Matrix computation](https://raw.githubusercontent.com/wiki/slms4redd/utils/img/change_matrix/LUCM_computation-August2015.png)
 
 * **The second stage** will compute the statistics
 
