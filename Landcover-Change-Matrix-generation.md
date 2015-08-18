@@ -33,7 +33,7 @@ A Raster timeseries, representing the Vietnam landuse, country based.
 At the moment **4** time istances are available: 1995, 2000, 2005, 2010.
 **NB** It's still not clear if the spatial resolution is 30m or 100m
 
-* The NFIS dataset 
+* The **NFIS** dataset 
 The *NFI* dataset, a mixed set of **shapefiles** and **mapinfo** files, representing the Vietnam landuse in 2015, Provinces based.
 At the moment only the Backan province is available, data for other countries will be produced through next year (2016)
 
