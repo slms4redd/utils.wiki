@@ -85,7 +85,9 @@ The **NFI** is imported using the SLMS standard Timeseries ingestion flow.
 * **The second stage** will compute the statistics. 
 
 The **Change Matrix Processing** step will be implemented using an ad-hoc JAI operator called ChangeMatrix.
-The JAI library, **J**ava **A**dvanced **I**magining ([wikpedia link](https://en.wikipedia.org/wiki/Java_Advanced_Imaging)) is a high performance Raster image processing library that is used also by [geoserver for its raster processing](http://docs.geoserver.org/stable/en/user/webadmin/server/JAI.html). It is geospatial unaware and it compute the processing in the raster area.
+The JAI library, **J**ava **A**dvanced **I**magining ([wikpedia link](https://en.wikipedia.org/wiki/Java_Advanced_Imaging)) is a high performance Raster image processing library that is used also by [geoserver for its raster processing](http://docs.geoserver.org/stable/en/user/webadmin/server/JAI.html). 
+
+It is geospatial unaware and it compute the processing in the raster area.
 The ChangeMatrix component implemented in the project [JAI-ext](https://github.com/geosolutions-it/jai-ext) compute exactly, in a generic way, the LandCoverChangeMatrix as required by the VietnamSLMS platform.
 
 Integration with the SLMS portal
